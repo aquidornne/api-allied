@@ -1,10 +1,13 @@
 # Modelo de Contrato de Reserva - Verde SL
 
-Este diretório contém o modelo genérico do contrato de prestação de serviços de Software como Serviço (SaaS) do sistema Verde SL.
+Este diretório contém o modelo genérico do contrato de prestação de serviços de Software como Serviço (SaaS) do sistema Verde SL, com layout, cores e marca Verde SL preservados.
 
-## Arquivo principal
+## Arquivos principais
 
-- `contrato_reserva_modelo.docx` — modelo pronto para envio ao cliente, com placeholders no lugar de dados sensíveis.
+- `contrato_reserva_modelo.pdf` — **recomendado para envio ao cliente** (layout completo com logo, cabeçalho e rodapé)
+- `contrato_reserva_modelo.docx` — versão editável em Word
+- `contrato_reserva_modelo.html` — template HTML/CSS usado na geração do PDF
+- `assets/logo_verde_sl.jpg` — logo extraída do contrato original
 
 ## Campos a preencher
 
@@ -33,8 +36,11 @@ Antes de enviar a um cliente, substitua os placeholders abaixo pelos dados reais
 | `[CIDADE]` | Cidade da assinatura |
 | `[DATA DA ASSINATURA]` | Data de assinatura |
 
-## Regenerar o documento
+## Regenerar os documentos
 
 ```bash
+pip install weasyprint python-docx
 python3 documentos/contratos/gerar_modelo_contrato.py
 ```
+
+O script gera o PDF (via WeasyPrint) e o DOCX a partir do template HTML.
