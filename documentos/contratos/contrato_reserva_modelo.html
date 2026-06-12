@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Contrato de Prestação de Serviços - Verde SL</title>
+  <style>
+    @page {
+      size: A4;
+      margin: 2.2cm 2.4cm 2.4cm 2.4cm;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: "DejaVu Sans", "Liberation Sans", Arial, sans-serif;
+      font-size: 10.5pt;
+      line-height: 1.55;
+      color: #333333;
+      margin: 0;
+      text-align: justify;
+    }
+
+    .header {
+      display: table;
+      width: 100%;
+      margin-bottom: 14px;
+    }
+
+    .header-left,
+    .header-right {
+      display: table-cell;
+      vertical-align: middle;
+    }
+
+    .header-left {
+      width: 55%;
+    }
+
+    .header-right {
+      width: 45%;
+      text-align: right;
+      font-size: 9.5pt;
+      line-height: 1.45;
+      color: #444444;
+    }
+
+    .header-right strong {
+      display: block;
+      font-size: 11pt;
+      color: #2f2f2f;
+      margin-bottom: 2px;
+    }
+
+    .logo {
+      width: 230px;
+      height: auto;
+    }
+
+    .header-line {
+      border: 0;
+      border-top: 1px solid #d4d4d4;
+      margin: 0 0 28px 0;
+    }
+
+    .doc-title {
+      text-align: center;
+      font-size: 13pt;
+      font-weight: 700;
+      line-height: 1.35;
+      color: #2a2a2a;
+      margin: 0 0 24px 0;
+      letter-spacing: 0.2px;
+    }
+
+    .preamble {
+      margin-bottom: 22px;
+    }
+
+    .parties-box {
+      border-left: 2px solid #d4d4d4;
+      padding-left: 18px;
+      margin: 18px 0 8px 0;
+    }
+
+    .party-block {
+      margin-bottom: 16px;
+    }
+
+    .party-block:last-child {
+      margin-bottom: 0;
+    }
+
+    .party-title {
+      font-weight: 700;
+      margin-bottom: 6px;
+      color: #2a2a2a;
+    }
+
+    .party-line {
+      margin: 2px 0;
+    }
+
+    .party-line strong {
+      font-weight: 700;
+    }
+
+    .clause {
+      margin-top: 22px;
+      page-break-inside: avoid;
+    }
+
+    .clause-title {
+      font-size: 10.5pt;
+      font-weight: 700;
+      color: #2a2a2a;
+      margin: 0 0 8px 0;
+      padding-bottom: 6px;
+      border-bottom: 1px solid #d4d4d4;
+      text-transform: uppercase;
+      letter-spacing: 0.2px;
+    }
+
+    p {
+      margin: 0 0 12px 0;
+    }
+
+    ul {
+      margin: 0 0 12px 0;
+      padding-left: 18px;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    .subclause-title {
+      font-weight: 700;
+    }
+
+    .signature-section {
+      margin-top: 28px;
+      page-break-inside: avoid;
+    }
+
+    .signature-date {
+      text-align: center;
+      margin: 24px 0 36px 0;
+    }
+
+    .signature-block {
+      text-align: center;
+      margin: 28px 0;
+    }
+
+    .signature-line {
+      width: 280px;
+      border-top: 1px solid #333333;
+      margin: 0 auto 8px auto;
+    }
+
+    .signature-name {
+      font-weight: 700;
+      margin: 0;
+    }
+
+    .signature-role {
+      margin: 2px 0 0 0;
+    }
+
+    .footer {
+      margin-top: 36px;
+      padding-top: 14px;
+      border-top: 1px solid #d4d4d4;
+      text-align: center;
+      page-break-inside: avoid;
+    }
+
+    .footer-brand {
+      font-weight: 700;
+      color: #3a3a3a;
+      margin: 0 0 4px 0;
+      font-size: 10pt;
+    }
+
+    .footer-contact {
+      margin: 0 0 8px 0;
+      color: #555555;
+      font-size: 9.5pt;
+    }
+
+    .footer-note {
+      margin: 0;
+      color: #8a8a8a;
+      font-size: 8.5pt;
+    }
+
+    strong {
+      font-weight: 700;
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <div class="header-left">
+      <img class="logo" src="assets/logo_verde_sl.jpg" alt="Verde Tecnologia Imobiliária">
+    </div>
+    <div class="header-right">
+      <strong>VERDE SL</strong>
+      Sistema de Gestão para Loteamentos<br>
+      comercial@verdesl.com.br
+    </div>
+  </div>
+  <hr class="header-line">
+
+  <h1 class="doc-title">
+    CONTRATO DE PRESTAÇÃO DE SERVIÇOS<br>
+    DE SOFTWARE COMO SERVIÇO
+  </h1>
+
+  <p class="preamble">
+    Pelo presente instrumento particular de <strong>CONTRATO DE PRESTAÇÃO DE SERVIÇOS DE
+    SOFTWARE COMO SERVIÇO</strong>, de um lado, <strong>QUIDORNNE SISTEMAS</strong>, pessoa jurídica de direito
+    privado, inscrita no CNPJ sob o nº <strong>26.912.300/0001-30</strong>, com sede na R SARGENTO MANUEL
+    RODRIGUES, 706, CABUIS, NILÓPOLIS - RJ, CEP 26.545-787, doravante denominada <strong>CONTRATADA</strong>, e,
+    de outro lado, <strong>[RAZÃO SOCIAL DA CONTRATANTE]</strong>, pessoa jurídica de direito
+    privado, inscrita no CNPJ sob o nº <strong>[CNPJ DA CONTRATANTE]</strong>, com sede em
+    <strong>[ENDEREÇO COMPLETO DA CONTRATANTE]</strong>, representada neste ato por seu representante
+    legal devidamente habilitado, doravante denominada <strong>CONTRATANTE</strong>, têm entre si justo e contratado
+    o seguinte:
+  </p>
+
+  <div class="parties-box">
+    <div class="party-block">
+      <div class="party-title">CONTRATADA: QUIDORNNE SISTEMAS</div>
+      <div class="party-line"><strong>CNPJ:</strong> 26.912.300/0001-30</div>
+      <div class="party-line"><strong>Endereço:</strong> R SARGENTO MANUEL RODRIGUES, 706, CABUIS, NILÓPOLIS - RJ, CEP 26.545-787</div>
+      <div class="party-line"><strong>E-mail:</strong> comercial@verdesl.com.br</div>
+    </div>
+    <div class="party-block">
+      <div class="party-title">CONTRATANTE: [RAZÃO SOCIAL DA CONTRATANTE]</div>
+      <div class="party-line"><strong>CNPJ:</strong> [CNPJ DA CONTRATANTE]</div>
+      <div class="party-line"><strong>Endereço:</strong> [ENDEREÇO COMPLETO DA CONTRATANTE]</div>
+      <div class="party-line"><strong>E-mail:</strong> [E-MAIL DA CONTRATANTE]</div>
+      <div class="party-line"><strong>Telefone:</strong> [TELEFONE DA CONTRATANTE]</div>
+    </div>
+  </div>
+
+  <div class="clause">
+    <div class="clause-title">CLÁUSULA 1ª - DO OBJETO</div>
+    <p>
+      O presente contrato tem por objeto a prestação de serviços de acesso e utilização do sistema de
+      gestão para loteamentos denominado <strong>"Verde SL"</strong>, disponibilizado na modalidade Software como
+      Serviço, incluindo todas as funcionalidades, módulos e recursos disponíveis na plataforma, bem como
+      suporte técnico especializado, atualizações, melhorias e manutenção do sistema.
+    </p>
+    <p>
+      O sistema contempla funcionalidades relacionadas à gestão de empreendimentos imobiliários,
+      incluindo, mas não se limitando a: gestão de lotes, controle de vendas, gestão financeira, cobrança
+      automatizada, geração de documentos, relatórios gerenciais, portal do cliente e demais recursos
+      disponibilizados pela plataforma.
+    </p>
+    <p>
+      O presente contrato abrange a gestão de <strong>[NÚMERO DE EMPREENDIMENTOS]</strong> empreendimento(s)
+      operado(s) pela <strong>CONTRATANTE</strong>, configurado(s) de forma independente no sistema, com cadastro, financeiro, cobrança
+      e relatórios próprios, permitindo gestão unificada ou separada conforme a operação do cliente:
+    </p>
+    <ul>
+      <li>Empreendimento 1: <strong>[QUANTIDADE]</strong> lotes;</li>
+      <li>Empreendimento 2: <strong>[QUANTIDADE]</strong> lotes;</li>
+    </ul>
+    <p><em>(Incluir quantos empreendimentos forem necessários, conforme acordado entre as partes.)</em></p>
+    <p>
+      O presente contrato limita-se ao gerenciamento de até <strong>[LIMITE TOTAL DE LOTES]</strong> lotes ativos, no
+      conjunto dos empreendimentos contratados. Os nomes comerciais definitivos de cada
+      loteamento serão confirmados no processo de implementação.
+    </p>
+    <p>
+      Está incluída no presente contrato a integração do sistema com WhatsApp Business API, com
+      franquia mensal de <strong>[FRANQUIA DE MENSAGENS]</strong> mensagens incluídas na mensalidade. Mensagens excedentes à
+      franquia serão cobradas ao valor de <strong>R$ [VALOR POR MENSAGEM EXCEDENTE]</strong> por mensagem.
+    </p>
+    <p>
+      Está igualmente incluída a integração bancária (CNAB ou API, conforme banco definido pela
+      <strong>CONTRATANTE</strong>), régua de cobrança multicanal (e-mail, WhatsApp e SMS), portal do cliente, contratos,
+      propostas e relatórios financeiros.
+    </p>
+    <p>
+      A <strong>CONTRATADA</strong> se compromete a disponibilizar o sistema com configurações específicas
+      conforme as necessidades dos empreendimentos da <strong>CONTRATANTE</strong>, incluindo customizações de
+      regras de negócio — desde que não afetem o sistema estruturalmente e sejam acordadas entre as
+      partes quanto à viabilidade e prazo.
+    </p>
+    <p>
+      Caso haja inclusão de novo empreendimento ou ampliação do limite de lotes além do previsto
+      neste contrato, deverá ser celebrado novo acordo entre as partes.
+    </p>
+  </div>
+
+  <div class="clause">
+    <div class="clause-title">CLÁUSULA 2ª - DO PRAZO E RENOVAÇÃO</div>
+    <p>
+      O presente contrato terá vigência inicial de <strong>1 (um) ano</strong>, contado a partir da data de conclusão
+      das configurações iniciais e ativação do sistema para utilização real pela <strong>CONTRATANTE</strong>, renovando-se
+      automaticamente por períodos sucessivos de <strong>1 (um) ano</strong>, salvo denúncia expressa de qualquer das
+      partes, mediante comunicação escrita com antecedência mínima de <strong>30 (trinta) dias</strong> do término do
+      período vigente.
+    </p>
+    <p>
+      A renovação automática ocorrerá mediante o pagamento da mensalidade correspondente ao
+      período seguinte, mantendo-se todas as cláusulas e condições do presente contrato, exceto se houver
+      alteração expressa e acordada entre as partes.
+    </p>
+    <p>
+      Caso nenhuma das partes manifeste interesse em não renovar o contrato, o mesmo será
+      automaticamente renovado nas mesmas condições, sendo que os valores poderão ser reajustados
+      conforme previsto na Cláusula 3ª.
+    </p>
+    <p>
+      Os empreendimentos poderão entrar em operação de forma sequencial ou simultânea, conforme
+      disponibilidade dos documentos e definição do banco para integração, sem prejuízo da vigência
+      contratual.
+    </p>
+  </div>
+
+  <div class="clause">
+    <div class="clause-title">CLÁUSULA 3ª - DOS VALORES E FORMA DE PAGAMENTO</div>
+    <p>
+      <span class="subclause-title">3.1. Taxa de configuração inicial (setup):</span> A <strong>CONTRATANTE</strong> pagará à <strong>CONTRATADA</strong> o valor
+      único de <strong>R$ [VALOR DO SETUP]</strong> referente à configuração inicial do
+      sistema para os empreendimentos contratados. O pagamento será efetuado integralmente via PIX no ato da
+      assinatura do presente contrato, sendo condição indispensável para o início da implementação.
+    </p>
+    <p>
+      <span class="subclause-title">3.2. Mensalidade:</span> Pela prestação dos serviços objeto deste contrato, a <strong>CONTRATANTE</strong> pagará à
+      <strong>CONTRATADA</strong> o valor mensal único de <strong>R$ [VALOR DA MENSALIDADE]</strong>, devido a cada mês
+      de vigência do contrato, abrangendo os empreendimentos contratados.
+    </p>
+    <p>
+      <span class="subclause-title">3.3. Início da cobrança da mensalidade:</span> O pagamento da mensalidade terá início somente
+      após a conclusão das configurações iniciais e ativação do sistema para utilização real pela
+      <strong>CONTRATANTE</strong>. A primeira parcela será cobrada em até <strong>5 (cinco) dias úteis</strong> após a data de ativação, e
+      as demais parcelas sempre na mesma data do mês correspondente ao vencimento da primeira
+      mensalidade.
+    </p>
+    <p>
+      <span class="subclause-title">3.4.</span> O pagamento das mensalidades será efetuado mediante boleto bancário, que será enviado
+      pela <strong>CONTRATADA</strong> com antecedência mínima de <strong>5 (cinco) dias úteis</strong> do vencimento.
+    </p>
+    <p>
+      <span class="subclause-title">3.5. Pagamento anual (opcional):</span> A <strong>CONTRATANTE</strong> poderá optar, a qualquer tempo, pelo
+      pagamento anual antecipado no valor de <strong>R$ [VALOR DO PLANO ANUAL]</strong>, equivalente a
+      <strong>[QUANTIDADE DE MESES DO PLANO ANUAL]</strong> mensalidades (desconto de <strong>[QUANTIDADE DE MESES DE DESCONTO]</strong> mensalidades, ou <strong>[PERCENTUAL DE DESCONTO]%</strong> sobre o valor de 12 meses), em
+      substituição à cobrança mensal de <strong>R$ [VALOR DA MENSALIDADE]</strong> pelo período de <strong>12 (doze) meses</strong> subsequentes à data
+      do pagamento.
+    </p>
+    <p>
+      <span class="subclause-title">3.6.</span> Os valores da mensalidade poderão ser reajustados anualmente, a partir do primeiro mês de
+      vigência do contrato, pelo índice <strong>IGP-M</strong> (Índice Geral de Preços do Mercado) ou, na sua ausência, por
+      outro índice oficial que o substitua, ou ainda por percentual acordado entre as partes.
+    </p>
+    <p>
+      <span class="subclause-title">3.7.</span> Em caso de atraso no pagamento superior a <strong>5 (cinco) dias</strong> do vencimento, a <strong>CONTRATADA</strong>
+      poderá suspender o acesso ao sistema, mediante comunicação prévia de <strong>48 (quarenta e oito) horas</strong>,
+      sem prejuízo da cobrança de multa moratória de <strong>2% (dois por cento)</strong> sobre o valor em atraso e juros
+      de mora de <strong>1% (um por cento) ao mês</strong>, calculados pro rata die.
+    </p>
+  </div>
+
+  <div class="clause">
+    <div class="clause-title">CLÁUSULA 4ª - DA IMPLEMENTAÇÃO E CONFIGURAÇÃO INICIAL</div>
+    <p>
+      A <strong>CONTRATADA</strong> se compromete a realizar a implementação e configuração inicial do sistema
+      para os empreendimentos contratados no prazo de até <strong>[PRAZO DE IMPLEMENTAÇÃO] dias úteis</strong>, contados exclusivamente
+      a partir do cumprimento simultâneo das seguintes condições pela <strong>CONTRATANTE</strong>:
+    </p>
+    <ul>
+      <li>Assinatura do presente contrato por ambas as partes;</li>
+      <li>Pagamento integral da taxa de configuração inicial (setup) via PIX;</li>
+      <li>Fornecimento integral do material necessário para integração do sistema (informações, documentos, dados e demais insumos solicitados pela <strong>CONTRATADA</strong>).</li>
+    </ul>
+    <p>
+      O prazo de implementação somente terá início quando todas as condições acima forem
+      atendidas. A ausência ou atraso no cumprimento de qualquer uma delas implicará o não início ou a
+      prorrogação do prazo de implementação em igual período.
+    </p>
+    <p>
+      A configuração inicial inclui, para cada empreendimento contratado: criação e configuração no
+      sistema, parametrização financeira (regras de juros, multa e correção monetária), integração bancária
+      (CNAB ou API, conforme banco escolhido), carga inicial de lotes e precificação, configuração de régua
+      de cobrança e portal do cliente, integração com WhatsApp Business, criação de mapas interativos,
+      configuração de templates e treinamento da equipe.
+    </p>
+    <p>
+      A <strong>CONTRATANTE</strong> se compromete a fornecer todas as informações, documentos e dados
+      necessários para a implementação no prazo acordado, sob pena de prorrogação do prazo de
+      implementação proporcional ao atraso.
+    </p>
+  </div>
+
+  <div class="clause">
+    <div class="clause-title">CLÁUSULA 5ª - DAS OBRIGAÇÕES DA CONTRATADA</div>
+    <p>Constituem obrigações da <strong>CONTRATADA</strong>, sem prejuízo de outras previstas neste contrato:</p>
+    <ul>
+      <li>Manter o sistema disponível e acessível <strong>24 (vinte e quatro) horas por dia, 7 (sete) dias por semana</strong>, exceto em casos de manutenção programada, que será comunicada com antecedência mínima de <strong>48 (quarenta e oito) horas</strong>;</li>
+      <li>Fornecer suporte técnico especializado para resolução de dúvidas e problemas relacionados ao uso do sistema;</li>
+      <li>Manter a confidencialidade de todos os dados e informações da <strong>CONTRATANTE</strong>;</li>
+      <li>Fornecer atualizações, melhorias e correções do sistema sem custo adicional;</li>
+      <li>Garantir a segurança dos dados, utilizando tecnologias adequadas de proteção e criptografia;</li>
+      <li>Fornecer treinamento inicial da equipe da <strong>CONTRATANTE</strong> no uso do sistema;</li>
+      <li>Manter logs e registros de todas as operações realizadas no sistema para fins de auditoria.</li>
+    </ul>
+  </div>
+
+  <div class="clause">
+    <div class="clause-title">CLÁUSULA 6ª - DAS OBRIGAÇÕES DA CONTRATANTE</div>
+    <p>Constituem obrigações da <strong>CONTRATANTE</strong>, sem prejuízo de outras previstas neste contrato:</p>
+    <ul>
+      <li>Efetuar o pagamento da taxa de configuração inicial (setup) via PIX no ato da assinatura e das mensalidades em dia, conforme estabelecido na Cláusula 3ª;</li>
+      <li>Fornecer todas as informações, documentos, dados e material necessário para a implementação e funcionamento do sistema;</li>
+      <li>Utilizar o sistema de forma adequada, conforme as instruções fornecidas pela <strong>CONTRATADA</strong>;</li>
+      <li>Manter a confidencialidade de suas credenciais de acesso (login e senha);</li>
+      <li>Responsabilizar-se pelo uso adequado do sistema por seus funcionários e terceiros autorizados;</li>
+      <li>Comunicar imediatamente à <strong>CONTRATADA</strong> qualquer problema, falha ou inconsistência identificada no sistema;</li>
+      <li>Não realizar tentativas de acesso não autorizado, modificação ou interferência no sistema;</li>
+      <li>Garantir que os dados fornecidos sejam verdadeiros, completos e atualizados.</li>
+    </ul>
+  </div>
+
+  <div class="clause">
+    <div class="clause-title">CLÁUSULA 7ª - DA RESPONSABILIDADE E PROTEÇÃO CONTRA ERROS DO USUÁRIO</div>
+    <p>
+      <span class="subclause-title">7.1.</span> A <strong>CONTRATADA</strong> não se responsabiliza por erros, inconsistências ou prejuízos
+      decorrentes de uso inadequado do sistema pela <strong>CONTRATANTE</strong>, seus funcionários ou terceiros
+      autorizados, incluindo, mas não se limitando a:
+    </p>
+    <ul>
+      <li>Inserção incorreta de dados, informações ou valores;</li>
+      <li>Manipulação indevida de funcionalidades ou configurações do sistema;</li>
+      <li>Uso do sistema de forma diversa das instruções fornecidas ou do treinamento realizado;</li>
+      <li>Falhas na interpretação de relatórios, indicadores ou informações geradas pelo sistema;</li>
+      <li>Decisões tomadas com base em informações incorretas inseridas pela <strong>CONTRATANTE</strong>;</li>
+      <li>Perda de dados decorrente de exclusão acidental ou intencional realizada pela <strong>CONTRATANTE</strong>;</li>
+      <li>Uso de credenciais de acesso por pessoas não autorizadas ou compartilhamento indevido de senhas;</li>
+      <li>Falhas decorrentes de integração com sistemas de terceiros quando a configuração ou parametrização tenha sido realizada pela <strong>CONTRATANTE</strong> ou sob sua orientação.</li>
+    </ul>
+    <p>
+      <span class="subclause-title">7.2.</span> A <strong>CONTRATADA</strong> se compromete a fornecer orientações, documentação e treinamento
+      adequados para o uso correto do sistema, porém a responsabilidade pelo uso adequado e pela
+      veracidade dos dados inseridos é exclusiva da <strong>CONTRATANTE</strong>.
+    </p>
+    <p>
+      <span class="subclause-title">7.3.</span> Em caso de erro identificado pela <strong>CONTRATANTE</strong> decorrente de uso inadequado, a
+      <strong>CONTRATADA</strong> poderá prestar serviços de correção ou recuperação de dados, que serão cobrados
+      separadamente, conforme tabela de serviços adicionais, salvo quando o erro decorrer de falha técnica
+      comprovada do sistema.
+    </p>
+    <p>
+      <span class="subclause-title">7.4.</span> A <strong>CONTRATADA</strong> não se responsabiliza por decisões comerciais, financeiras ou operacionais
+      tomadas pela <strong>CONTRATANTE</strong> com base em informações geradas pelo sistema, sendo que o sistema é
+      uma ferramenta de apoio à gestão e não substitui a análise crítica e a tomada de decisão responsável
+      da <strong>CONTRATANTE</strong>.
+    </p>
+  </div>
+
+  <div class="clause">
+    <div class="clause-title">CLÁUSULA 8ª - DA DISPONIBILIDADE E GARANTIAS</div>
+    <p>
+      A <strong>CONTRATADA</strong> se compromete a manter o sistema disponível com índice de disponibilidade
+      mínimo de <strong>99% (noventa e nove por cento)</strong> ao mês, calculado sobre o total de horas do mês,
+      excluindo-se períodos de manutenção programada e comunicada previamente.
+    </p>
+    <p>
+      Em caso de indisponibilidade não programada superior a <strong>4 (quatro) horas consecutivas</strong>, a
+      <strong>CONTRATADA</strong> se compromete a comunicar imediatamente a <strong>CONTRATANTE</strong> e tomar todas as
+      medidas necessárias para restabelecer o serviço no menor prazo possível.
+    </p>
+    <p>
+      A <strong>CONTRATADA</strong> garante que o sistema possui cobertura de testes automatizados e
+      funcionalidades estáveis, porém não se responsabiliza por falhas decorrentes de fatores externos,
+      como falhas de infraestrutura de internet, ataques cibernéticos, ou casos fortuitos e de força maior.
+    </p>
+  </div>
+
+  <div class="clause">
+    <div class="clause-title">CLÁUSULA 9ª - DA CONFIDENCIALIDADE</div>
+    <p>
+      As partes se comprometem a manter absoluta confidencialidade sobre todas as informações,
+      dados, documentos e conhecimentos de qualquer natureza que venham a ter acesso em decorrência
+      da execução deste contrato, comprometendo-se a não divulgá-los, total ou parcialmente, a terceiros,
+      sem prévia autorização escrita da parte interessada, mesmo após o término do contrato.
+    </p>
+    <p>
+      A <strong>CONTRATADA</strong> se compromete a adotar todas as medidas técnicas e organizacionais
+      necessárias para proteger os dados da <strong>CONTRATANTE</strong>, em conformidade com a Lei Geral de Proteção
+      de Dados (LGPD - Lei nº 13.709/2018).
+    </p>
+  </div>
+
+  <div class="clause">
+    <div class="clause-title">CLÁUSULA 10ª - DA PROPRIEDADE INTELECTUAL</div>
+    <p>
+      O sistema <strong>"Verde SL"</strong>, incluindo seu código-fonte, design, funcionalidades, documentação e
+      demais elementos, é de propriedade exclusiva da <strong>CONTRATADA</strong>, sendo vedada à <strong>CONTRATANTE</strong>
+      qualquer tentativa de cópia, reprodução, modificação, engenharia reversa ou uso não autorizado.
+    </p>
+    <p>
+      Os dados inseridos no sistema pela <strong>CONTRATANTE</strong> são de sua propriedade, sendo garantido o
+      direito de exportação e portabilidade dos dados, conforme previsto na legislação aplicável.
+    </p>
+  </div>
+
+  <div class="clause">
+    <div class="clause-title">CLÁUSULA 11ª - DA RESCISÃO</div>
+    <p>O presente contrato poderá ser rescindido:</p>
+    <ul>
+      <li>Por qualquer das partes, mediante comunicação escrita com antecedência mínima de <strong>30 (trinta) dias</strong> do término do período vigente, sem multa e sem necessidade de justificativa, desde que não haja pendências financeiras;</li>
+      <li>Pela <strong>CONTRATADA</strong>, em caso de inadimplência da <strong>CONTRATANTE</strong> superior a <strong>30 (trinta) dias</strong>, mediante comunicação prévia de <strong>15 (quinze) dias</strong>;</li>
+      <li>Por qualquer das partes, em caso de descumprimento grave de cláusulas contratuais, mediante comunicação escrita, após prazo de <strong>15 (quinze) dias</strong> para regularização, sem prejuízo de indenização por perdas e danos;</li>
+      <li>Por qualquer das partes, em caso de falência, concordata, dissolução ou extinção da outra parte.</li>
+    </ul>
+    <p>
+      Não haverá multa ou penalidade pela rescisão antecipada, desde que observada a comunicação
+      com antecedência mínima de <strong>30 (trinta) dias</strong> e a inexistência de pendências financeiras.
+    </p>
+    <p>
+      Em caso de rescisão, a <strong>CONTRATADA</strong> se compromete a disponibilizar os dados da <strong>CONTRATANTE</strong>
+      em formato exportável por período de <strong>30 (trinta) dias</strong> após a rescisão, após o qual os dados poderão
+      ser excluídos definitivamente.
+    </p>
+  </div>
+
+  <div class="clause">
+    <div class="clause-title">CLÁUSULA 12ª - DAS ALTERAÇÕES CONTRATUAIS</div>
+    <p>
+      As alterações ao presente contrato somente produzirão efeitos se realizadas por escrito e
+      mediante acordo expresso entre as partes, através de aditivo contratual.
+    </p>
+    <p>
+      A <strong>CONTRATADA</strong> poderá atualizar funcionalidades, melhorias e recursos do sistema sem
+      necessidade de alteração contratual, desde que não impliquem em redução de funcionalidades já
+      disponibilizadas ou alteração de valores sem prévio acordo.
+    </p>
+  </div>
+
+  <div class="clause">
+    <div class="clause-title">CLÁUSULA 13ª - DO FORO</div>
+    <p>
+      Para dirimir quaisquer controvérsias oriundas do presente contrato, as partes elegem o foro da
+      comarca de <strong>[CIDADE/UF DO FORO]</strong>, renunciando a qualquer outro, por mais privilegiado que
+      seja.
+    </p>
+  </div>
+
+  <div class="clause">
+    <div class="clause-title">CLÁUSULA 14ª - DAS DISPOSIÇÕES GERAIS</div>
+    <p>
+      Este contrato representa o acordo integral entre as partes, substituindo todos os entendimentos
+      anteriores, sejam verbais ou escritos, relativos ao objeto aqui tratado.
+    </p>
+    <p>
+      A tolerância de qualquer das partes com o descumprimento de qualquer cláusula deste contrato
+      não constituirá novação ou renúncia de direitos.
+    </p>
+    <p>
+      Caso qualquer cláusula deste contrato seja considerada inválida ou ineficaz, as demais cláusulas
+      permanecerão em pleno vigor e efeito.
+    </p>
+    <p>
+      As comunicações entre as partes deverão ser realizadas por escrito, através de e-mail, carta
+      registrada ou outro meio que comprove o recebimento.
+    </p>
+    <p>
+      E, por estarem assim justos e contratados, as partes assinam o presente instrumento em <strong>2 (duas) vias</strong>
+      de igual teor e forma.
+    </p>
+
+    <div class="signature-section">
+      <div class="signature-date">[CIDADE], [DATA DA ASSINATURA].</div>
+
+      <div class="signature-block">
+        <div class="signature-line"></div>
+        <p class="signature-name">QUIDORNNE SISTEMAS</p>
+        <p class="signature-role">CONTRATADA</p>
+      </div>
+
+      <div class="signature-block">
+        <div class="signature-line"></div>
+        <p class="signature-name">[RAZÃO SOCIAL DA CONTRATANTE]</p>
+        <p class="signature-role">CNPJ: [CNPJ DA CONTRATANTE]</p>
+        <p class="signature-role">CONTRATANTE</p>
+      </div>
+    </div>
+
+    <div class="footer">
+      <p class="footer-brand">Verde SL - Sistema de Gestão para Loteamentos</p>
+      <p class="footer-contact">comercial@verdesl.com.br | www.verdesl.com.br</p>
+      <p class="footer-note">Este documento é um modelo genérico para fins comerciais.</p>
+    </div>
+  </div>
+</body>
+</html>
